@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>案件类型介绍 - 法律服务平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #1a3a6c, #2c5aa0);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+        
+        /* Main Content */
+        main {
+            padding: 40px 0;
+        }
+        
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .page-title h1 {
+            font-size: 36px;
+            color: #1a3a6c;
+            margin-bottom: 10px;
+        }
+        
+        .page-title p {
+            color: #666;
+            font-size: 18px;
+        }
+        
+        /* Case Types Grid */
+        .case-types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .case-type-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .case-type-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .case-type-card h3 {
+            color: #1a3a6c;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        .case-type-card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .case-type-card .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c5aa0;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #999;
+        }
+        
+        /* Featured Cases */
+        .featured-section {
+            background: white;
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .section-title {
+            font-size: 28px;
+            color: #1a3a6c;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .case-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .case-item {
+            padding: 20px;
+            border-left: 4px solid #2c5aa0;
+            background: #f8f9fa;
+        }
+        
+        .case-item h4 {
+            color: #1a3a6c;
+            margin-bottom: 10px;
+        }
+        
+        .case-item p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 60px 0;
+            background: linear-gradient(135deg, #2c5aa0, #1a3a6c);
+            color: white;
+            border-radius: 10px;
+        }
+        
+        .cta-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #ffd700;
+            color: #1a3a6c;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #ffcc00;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a3a6c;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: #ffd700;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            color: #ccc;
+            font-size: 14px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 10px;
+            }
+            
+            .case-types-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">法律服务平台</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="lawyers.html">律师团队</a></li>
+                        <li><a href="cases.html">成功案例</a></li>
+                        <li><a href="case-types.html">案件类型</a></li>
+                        <li><a href="contact.html">在线咨询</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <div class="page-title">
+                <h1>专业案件类型服务</h1>
+                <p>十九个专业领域，五十多个专业团队，为您提供全方位法律服务</p>
+            </div>
+            
+            <div class="case-types-grid">
+                <div class="case-type-card">
+                    <h3>刑事辩护</h3>
+                    <p>专业刑事辩护团队，涵盖各类刑事案件，包括经济犯罪、职务犯罪、暴力犯罪等。</p>
+                    <p>我们坚持无罪推定原则，全力维护当事人合法权益。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-label">刑事案件</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">85%</div>
+                            <div class="stat-label">胜诉率</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-type-card">
+                    <h3>民事诉讼</h3>
+                    <p>处理各类民事纠纷，包括合同纠纷、侵权责任、婚姻家庭、继承等案件。</p>
+                    <p>注重调解与诉讼相结合，追求最佳解决方案。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">民事案件</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">90%</div>
+                            <div class="stat-label">调解成功率</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-type-card">
+                    <h3>商事仲裁</h3>
+                    <p>专业处理商业合同、公司股权、知识产权等商事争议。</p>
+                    <p>熟悉国内外仲裁规则，为客户提供高效争议解决服务。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">仲裁案件</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">客户满意度</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-type-card">
+                    <h3>知识产权</h3>
+                    <p>专利、商标、著作权、商业秘密等知识产权保护与维权。</p>
+                    <p>提供从申请到维权的全流程服务。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">300+</div>
+                            <div class="stat-label">知识产权案件</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">2000+</div>
+                            <div class="stat-label">专利申请</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-type-card">
+                    <h3>房地产与建设工程</h3>
+                    <p>房地产开发、买卖、租赁、物业管理及建设工程合同纠纷。</p>
+                    <p>拥有丰富的房地产项目经验，熟悉行业法规政策。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">250+</div>
+                            <div class="stat-label">房地产案件</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50亿+</div>
+                            <div class="stat-label">项目金额</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-type-card">
+                    <h3>金融与资本市场</h3>
+                    <p>银行、证券、保险、基金等金融业务法律服务。</p>
+                    <p>为企业融资、并购重组、上市等提供专业支持。</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">金融案件</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">30+</div>
+                            <div class="stat-label">上市公司服务</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="featured-section">
+                <h2 class="section-title">特色案件类型</h2>
+                <div class="case-list">
+                    <div class="case-item">
+                        <h4>网络传销案件</h4>
+                        <p>专门处理组织领导传销活动罪案件，熟悉广东省相关判例和司法实践。</p>
+                    </div>
+                    <div class="case-item">
+                        <h4>企业合规咨询</h4>
+                        <p>为企业提供全面的合规体系建设，预防法律风险。</p>
+                    </div>
+                    <div class="case-item">
+                        <h4>涉外法律事务</h4>
+                        <p>处理跨境投资、国际贸易、涉外婚姻等国际法律事务。</p>
+                    </div>
+                    <div class="case-item">
+                        <h4>行政复议与诉讼</h4>
+                        <p>代理各类行政争议案件，维护公民和企业合法权益。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-section">
+                <h2>需要专业法律帮助？</h2>
+                <p>无论您面临何种法律问题，我们的专业团队都能为您提供最合适的解决方案。</p>
+                <a href="contact.html" class="btn">立即咨询</a>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>关于我们</h3>
+                    <ul>
+                        <li><a href="index.html">律师事务所介绍</a></li>
+                        <li><a href="lawyers.html">律师团队</a></li>
+                        <li><a href="#">发展历程</a></li>
+                        <li><a href="#">荣誉资质</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>服务领域</h3>
+                    <ul>
+                        <li><a href="case-types.html">刑事辩护</a></li>
+                        <li><a href="case-types.html">民事诉讼</a></li>
+                        <li><a href="case-types.html">商事仲裁</a></li>
+                        <li><a href="case-types.html">知识产权</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>联系我们</h3>
+                    <ul>
+                        <li><a href="contact.html">在线咨询</a></li>
+                        <li><a href="#">电话咨询</a></li>
+                        <li><a href="#">办公地址</a></li>
+                        <li><a href="#">合作洽谈</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>法律资源</h3>
+                    <ul>
+                        <li><a href="cases.html">成功案例</a></li>
+                        <li><a href="#">法律资讯</a></li>
+                        <li><a href="#">法律法规</a></li>
+                        <li><a href="#">常见问题</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 法律服务平台. 保留所有权利.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

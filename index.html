@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>法律服务平台 | 专业律师在线咨询</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            color: #ffd700;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(30, 60, 114, 0.9), rgba(42, 82, 152, 0.9)), url('https://via.placeholder.com/1200x400') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 4rem 0;
+            margin-bottom: 3rem;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            background: #f8f9fa;
+            padding: 2rem 0;
+            margin: 2rem 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #1e3c72;
+        }
+        
+        .stat-text {
+            color: #666;
+        }
+        
+        .services {
+            padding: 3rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            color: #1e3c72;
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .service-card h3 {
+            margin-bottom: 1rem;
+            color: #1e3c72;
+        }
+        
+        .contact {
+            background: #f8f9fa;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #1e3c72;
+            color: white;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #2a5298;
+        }
+        
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 1rem;
+                flex-direction: column;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container nav-container">
+            <div class="logo">法律服务平台</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="lawyers.html">律师团队</a></li>
+                <li><a href="cases.html">成功案例</a></li>
+                <li><a href="case-types.html">案件类型</a></li>
+                <li><a href="contact.html">在线咨询</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="hero">
+        <div class="container">
+            <h1>专业律师在线咨询</h1>
+            <p>十九个专业领域和五十多个专业团队，为您提供全方位的法律服务</p>
+            <a href="contact.html" class="btn">立即咨询</a>
+        </div>
+    </div>
+    
+    <div class="stats">
+        <div class="container">
+            <div class="stat-item">
+                <div class="stat-number">28.8亿</div>
+                <div class="stat-text">累计挽回损失</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">200+</div>
+                <div class="stat-text">资深律师团队</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10000+</div>
+                <div class="stat-text">客户共同选择</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">300000+</div>
+                <div class="stat-text">累计案件</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="services">
+        <div class="container">
+            <h2 class="section-title">专业服务领域</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>民商事诉讼</h3>
+                    <p>合同纠纷、债权债务、房地产纠纷等</p>
+                </div>
+                <div class="service-card">
+                    <h3>刑事辩护</h3>
+                    <p>刑事辩护、取保候审、减刑假释等</p>
+                </div>
+                <div class="service-card">
+                    <h3>婚姻家庭</h3>
+                    <p>离婚诉讼、财产分割、子女抚养等</p>
+                </div>
+                <div class="service-card">
+                    <h3>公司法务</h3>
+                    <p>公司设立、股权纠纷、合规管理等</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="contact">
+        <div class="container">
+            <h2 class="section-title">免费在线咨询</h2>
+            <p>我们的专业律师团队随时为您提供法律咨询服务</p>
+            <a href="contact.html" class="btn">立即咨询</a>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="container">
+            <p>&copy; 2026 法律服务平台. 保留所有权利.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>专业律师团队 - 法律服务平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+        
+        .page-header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+        
+        .page-header h1 {
+            font-size: 36px;
+            color: #1e3c72;
+            margin-bottom: 20px;
+        }
+        
+        .page-header p {
+            font-size: 18px;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .lawyers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 40px 0 60px;
+        }
+        
+        .lawyer-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .lawyer-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .lawyer-image {
+            height: 200px;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 48px;
+        }
+        
+        .lawyer-info {
+            padding: 25px;
+        }
+        
+        .lawyer-name {
+            font-size: 22px;
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+        
+        .lawyer-title {
+            color: #2a5298;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .lawyer-specialties {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .lawyer-experience {
+            background: #f0f8ff;
+            padding: 15px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        
+        .stats-section {
+            background: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .stat-item {
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #1e3c72;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 15px;
+            }
+            
+            .page-header h1 {
+                font-size: 28px;
+            }
+            
+            .page-header p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">法律服务平台</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="cases.html">案例展示</a></li>
+                        <li><a href="services.html">案件类型</a></li>
+                        <li><a href="lawyers.html">律师团队</a></li>
+                        <li><a href="contact.html">在线咨询</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>专业律师团队</h1>
+            <p>我们拥有200+资深律师，覆盖19个专业领域，50多个专业团队，为您提供全方位的法律服务</p>
+        </div>
+
+        <div class="lawyers-grid">
+            <div class="lawyer-card">
+                <div class="lawyer-image">👨‍💼</div>
+                <div class="lawyer-info">
+                    <div class="lawyer-name">张明律师</div>
+                    <div class="lawyer-title">合伙人 | 刑事辩护专家</div>
+                    <div class="lawyer-specialties">专业领域：刑事辩护、经济犯罪、职务犯罪</div>
+                    <div class="lawyer-experience">执业经验：15年 | 成功案例：300+</div>
+                </div>
+            </div>
+
+            <div class="lawyer-card">
+                <div class="lawyer-image">👩‍💼</div>
+                <div class="lawyer-info">
+                    <div class="lawyer-name">李华律师</div>
+                    <div class="lawyer-title">高级合伙人 | 民商事诉讼专家</div>
+                    <div class="lawyer-specialties">专业领域：合同纠纷、公司法务、知识产权</div>
+                    <div class="lawyer-experience">执业经验：12年 | 成功案例：250+</div>
+                </div>
+            </div>
+
+            <div class="lawyer-card">
+                <div class="lawyer-image">👨‍💼</div>
+                <div class="lawyer-info">
+                    <div class="lawyer-name">王强律师</div>
+                    <div class="lawyer-title">合伙人 | 金融法律专家</div>
+                    <div class="lawyer-specialties">专业领域：银行金融、证券基金、保险法律</div>
+                    <div class="lawyer-experience">执业经验：10年 | 成功案例：200+</div>
+                </div>
+            </div>
+
+            <div class="lawyer-card">
+                <div class="lawyer-image">👩‍💼</div>
+                <div class="lawyer-info">
+                    <div class="lawyer-name">陈静律师</div>
+                    <div class="lawyer-title">高级律师 | 婚姻家事专家</div>
+                    <div class="lawyer-specialties">专业领域：婚姻家庭、继承纠纷、财产分割</div>
+                    <div class="lawyer-experience">执业经验：8年 | 成功案例：180+</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">资深律师</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">19</div>
+                    <div class="stat-label">专业领域</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">专业团队</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">10万+</div>
+                    <div class="stat-label">累计案件</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 法律服务平台. 保留所有权利.</p>
+            <p>联系电话：400-123-4567 | 邮箱：info@legalplatform.com</p>
+        </div>
+    </footer>
+</body>
+</html>

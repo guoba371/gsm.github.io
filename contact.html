@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线咨询 - 法律服务平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        button {
+            background: #3498db;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>法律服务平台</h1>
+            <p>专业、高效、值得信赖的法律服务</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="form-container">
+            <h2>在线咨询表单</h2>
+            <form id="consultationForm">
+                <div class="form-group">
+                    <label for="name">姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">联系电话 *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">电子邮箱</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="caseType">案件类型 *</label>
+                    <select id="caseType" name="caseType" required>
+                        <option value="">请选择案件类型</option>
+                        <option value="criminal">刑事辩护</option>
+                        <option value="civil">民事纠纷</option>
+                        <option value="commercial">商事合同</option>
+                        <option value="realEstate">房地产</option>
+                        <option value="labor">劳动争议</option>
+                        <option value="intellectual">知识产权</option>
+                        <option value="family">婚姻家庭</option>
+                        <option value="administrative">行政诉讼</option>
+                        <option value="other">其他</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">案件描述 *</label>
+                    <textarea id="description" name="description" placeholder="请详细描述您的法律问题，包括时间、地点、涉及人员等关键信息..." required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="urgency">紧急程度</label>
+                    <select id="urgency" name="urgency">
+                        <option value="normal">一般</option>
+                        <option value="urgent">紧急</option>
+                        <option value="veryUrgent">非常紧急</option>
+                    </select>
+                </div>
+                
+                <button type="submit">提交咨询</button>
+            </form>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 法律服务平台. 保留所有权利.</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.getElementById('consultationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('感谢您的咨询！我们的律师将在24小时内与您联系。');
+            // 这里可以添加实际的表单提交逻辑
+        });
+    </script>
+</body>
+</html>
